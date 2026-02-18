@@ -19,7 +19,7 @@ export default function PortfolioPage() {
   return (
     <div ref={appRef} id="app" className="h-full overflow-auto">
       <AnimatedBackground />
-      <Navbar navbarRef={navbarRef} appRef={appRef} />
+      <Navbar />
 
       <main className="relative z-10">
         <Hero />

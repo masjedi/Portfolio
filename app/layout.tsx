@@ -34,7 +34,11 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="h-full bg-dark-900 text-gray-100 font-sans ">
+      <body
+        className="h-full bg-dark-900 text-gray-100 font-sans      
+      suppressHydrationWarning
+       "
+      >
         {children}
       </body>
     </html>
